@@ -179,15 +179,6 @@ my first junior iOS developer position.
 
 ---
 
-###  RayonGo — In Development / En développement 🔧
-
-🇬🇧 iOS app for supermarket navigation — helps you find products faster.  
-🇫🇷 Application iOS de navigation en supermarché — trouvez vos articles plus rapidement.
-
-**Stack :** Swift, SwiftUI, Node.js, MongoDB
-
----
-
 ###  RPG 2D — Architecture & Algorithmique
 
 🇬🇧 Interactive role-playing game developed in JavaScript, featuring a smooth turn-based combat system.
