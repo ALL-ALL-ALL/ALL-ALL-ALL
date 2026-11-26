@@ -31,26 +31,26 @@ my first junior iOS developer position.
 
 
 <h3 align="left">
-  <b>You can reach me through:</b>&nbsp;
+  <b>You can reach me through:</b>
   
   <a href="mailto:allall88@icloud.com" target="_blank" rel="nofollow">
     <img alt="Email" title="Email"
     src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=flat"
     height="30">
   </a>
-  &nbsp;
+  
   <a href="https://www.linkedin.com/in/allan-ixart/" target="_blank" rel="nofollow">
     <img alt="LinkedIn" title="LinkedIn"
     src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=flat"
     height="30">
   </a>
-  &nbsp;
+  
   <a href="https://all-all-all.github.io/Allan-Ixart-Portfolio-/" target="_blank" rel="nofollow">
     <img alt="Portfolio" title="Portfolio"
     src="https://img.shields.io/badge/Portfolio-121013?logo=githubpages&logoColor=white&style=flat"
     height="30">
   </a>
-  &nbsp;
+  
   
 </h3>
 
