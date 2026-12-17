@@ -135,7 +135,7 @@ my first junior iOS developer position.
 
 <h2 align="center">🚀 My Projects / Mes Projets</h2>
 
-###  — In Development / En développement 🔧
+### LIDAR  — In Development / En développement 🔧
 
 — 🔧
 
