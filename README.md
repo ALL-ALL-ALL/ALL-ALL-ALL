@@ -135,13 +135,13 @@ my first junior iOS developer position.
 
 <h2 align="center">🚀 My Projects / Mes Projets</h2>
 
-### LIDAR  — In Development / En développement 🔧
+### LIDAR or not — In Development / En développement 🔧
 
 — 🔧
 
-**Stack** : Swift · SwiftUI · iCloud · Node.js · Express · MongoDB
+**Stack** : RealityKit · ARKIT ·
 
-[![App Store](https://img.shields.io/badge/App_Store-0D96F6?logo=app-store&logoColor=white&style=for-the-badge)](https://apple.com)
+
 
 ---
 ###  Capsule Temporelle — iOS App / Application iOS
